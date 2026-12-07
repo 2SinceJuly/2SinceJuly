@@ -8,17 +8,13 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
-# Display names, focus areas, and representative PRs shown on the profile.
+# Featured repositories in profile display order.
 PROJECTS = {
+    "stablyai/orca": ("Orca", "stablyai", "Droid hooks, Claude plan labels, usage reporting", [47853, 47836, 47804]),
     "morluto/rea": ("REA", "morluto", "Mach-O/IPS analysis, process sandbox, SQLite paging", [9570, 8469, 9331, 9108]),
     "QwenLM/qwen-code": ("Qwen Code", "QwenLM", "MCP tool routing, telemetry, shell context", [15757, 16495, 16491]),
-    "Tencent/AI-Infra-Guard": ("AI-Infra-Guard", "Tencent", "NVD advisories for AI products", [742]),
-    "agentscope-ai/OpenJudge": ("OpenJudge", "agentscope-ai", "Evaluation prompts, grader validation", [224, 226, 218]),
+    "agentscope-ai/agentscope": ("AgentScope", "agentscope-ai", "RAG upload routing, multi-tenant context", [3986, 3976]),
     "bytedance/deer-flow": ("DeerFlow", "ByteDance", "Thread lifecycle, agent memory, message parsing", [8036, 8146, 8066]),
-    "agentscope-ai/agentscope": ("agentscope", "agentscope-ai", "RAG upload routing, multi-tenant context", [3986, 3976]),
-    "Yuan1z0825/nature-skills": ("Nature Skills", "Yuan1z0825", "Editable text in PDF figures", [284]),
-    "pingdotgg/t3code": ("T3 Code", "pingdotgg", "Work-log image layout", [41597]),
-    "stablyai/orca": ("Orca", "stablyai", "Droid hooks, Claude plan labels, usage reporting", [47853, 47836, 47804]),
 }
 
 
@@ -54,18 +50,18 @@ def render(pages, owner):
     for page in pages:
         for pr in page["data"]["user"]["pullRequests"]["nodes"]:
             repo = pr["repository"]["nameWithOwner"]
-            if not pr["repository"]["isPrivate"] and repo.split("/", 1)[0].casefold() != profile_owner:
+            if (repo in PROJECTS and not pr["repository"]["isPrivate"]
+                    and repo.split("/", 1)[0].casefold() != profile_owner):
                 stars[repo] = pr["repository"]["stargazerCount"]
                 projects[repo][pr["number"]] = pr["title"]
     if not projects:
         raise ValueError("No public contributions returned")
 
     rows, highlights = [], []
-    order = {repo: index for index, repo in enumerate(PROJECTS)}
-    for repo in sorted(projects, key=lambda r: (-len(projects[r]), order.get(r, len(order)), r)):
+    for repo, (display, org, focus, pinned) in PROJECTS.items():
+        if repo not in projects:
+            continue
         prs = projects[repo]
-        org, name = repo.split("/")
-        display, org, focus, pinned = PROJECTS.get(repo, (name, org, prs[max(prs)], []))
         url = f"https://github.com/{repo}"
         count = len(prs)
         search = urlencode({"q": f"is:pr is:merged author:{owner}"})

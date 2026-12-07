@@ -21,15 +21,11 @@
 <table>
 <thead><tr><th>Project</th><th>Stars</th><th>Org</th><th>Merged</th><th>Focus</th></tr></thead>
 <tbody>
-<tr><td><strong><a href="https://github.com/stablyai/orca">Orca</a></strong></td><td><a href="https://github.com/stablyai/orca/stargazers"><img src="assets/stars/stablyai/orca.svg" alt="160,321 stars"></a></td><td>stablyai</td><td><a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="48 merged PRs" src="https://img.shields.io/badge/PRs-48-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Droid hooks, Claude plan labels, usage reporting</td></tr>
-<tr><td><strong><a href="https://github.com/morluto/rea">REA</a></strong></td><td><a href="https://github.com/morluto/rea/stargazers"><img src="assets/stars/morluto/rea.svg" alt="491,468 stars"></a></td><td>morluto</td><td><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="35 merged PRs" src="https://img.shields.io/badge/PRs-35-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Mach-O/IPS analysis, process sandbox, SQLite paging</td></tr>
-<tr><td><strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong></td><td><a href="https://github.com/QwenLM/qwen-code/stargazers"><img src="assets/stars/QwenLM/qwen-code.svg" alt="31,167 stars"></a></td><td>QwenLM</td><td><a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="18 merged PRs" src="https://img.shields.io/badge/PRs-18-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>MCP tool routing, telemetry, shell context</td></tr>
-<tr><td><strong><a href="https://github.com/agentscope-ai/agentscope">agentscope</a></strong></td><td><a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="assets/stars/agentscope-ai/agentscope.svg" alt="37,250 stars"></a></td><td>agentscope-ai</td><td><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="8 merged PRs" src="https://img.shields.io/badge/PRs-8-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>RAG upload routing, multi-tenant context</td></tr>
-<tr><td><strong><a href="https://github.com/pingdotgg/t3code">T3 Code</a></strong></td><td><a href="https://github.com/pingdotgg/t3code/stargazers"><img src="assets/stars/pingdotgg/t3code.svg" alt="91,202 stars"></a></td><td>pingdotgg</td><td><a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="7 merged PRs" src="https://img.shields.io/badge/PRs-7-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Work-log image layout</td></tr>
-<tr><td><strong><a href="https://github.com/Tencent/AI-Infra-Guard">AI-Infra-Guard</a></strong></td><td><a href="https://github.com/Tencent/AI-Infra-Guard/stargazers"><img src="assets/stars/Tencent/AI-Infra-Guard.svg" alt="7,896 stars"></a></td><td>Tencent</td><td><a href="https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="6 merged PRs" src="https://img.shields.io/badge/PRs-6-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>NVD advisories for AI products</td></tr>
-<tr><td><strong><a href="https://github.com/agentscope-ai/OpenJudge">OpenJudge</a></strong></td><td><a href="https://github.com/agentscope-ai/OpenJudge/stargazers"><img src="assets/stars/agentscope-ai/OpenJudge.svg" alt="1,140 stars"></a></td><td>agentscope-ai</td><td><a href="https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="5 merged PRs" src="https://img.shields.io/badge/PRs-5-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Evaluation prompts, grader validation</td></tr>
-<tr><td><strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong></td><td><a href="https://github.com/bytedance/deer-flow/stargazers"><img src="assets/stars/bytedance/deer-flow.svg" alt="86,188 stars"></a></td><td>ByteDance</td><td><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="5 merged PRs" src="https://img.shields.io/badge/PRs-5-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Thread lifecycle, agent memory, message parsing</td></tr>
-<tr><td><strong><a href="https://github.com/Yuan1z0825/nature-skills">Nature Skills</a></strong></td><td><a href="https://github.com/Yuan1z0825/nature-skills/stargazers"><img src="assets/stars/Yuan1z0825/nature-skills.svg" alt="56,315 stars"></a></td><td>Yuan1z0825</td><td><a href="https://github.com/Yuan1z0825/nature-skills/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="1 merged PRs" src="https://img.shields.io/badge/PRs-1-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Editable text in PDF figures</td></tr>
+<tr><td><strong><a href="https://github.com/stablyai/orca">Orca</a></strong></td><td><a href="https://github.com/stablyai/orca/stargazers"><img src="assets/stars/stablyai/orca.svg" alt="161,342 stars"></a></td><td>stablyai</td><td><a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="49 merged PRs" src="https://img.shields.io/badge/PRs-49-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Droid hooks, Claude plan labels, usage reporting</td></tr>
+<tr><td><strong><a href="https://github.com/morluto/rea">REA</a></strong></td><td><a href="https://github.com/morluto/rea/stargazers"><img src="assets/stars/morluto/rea.svg" alt="491,732 stars"></a></td><td>morluto</td><td><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="35 merged PRs" src="https://img.shields.io/badge/PRs-35-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Mach-O/IPS analysis, process sandbox, SQLite paging</td></tr>
+<tr><td><strong><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></strong></td><td><a href="https://github.com/QwenLM/qwen-code/stargazers"><img src="assets/stars/QwenLM/qwen-code.svg" alt="31,173 stars"></a></td><td>QwenLM</td><td><a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="18 merged PRs" src="https://img.shields.io/badge/PRs-18-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>MCP tool routing, telemetry, shell context</td></tr>
+<tr><td><strong><a href="https://github.com/agentscope-ai/agentscope">AgentScope</a></strong></td><td><a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="assets/stars/agentscope-ai/agentscope.svg" alt="37,266 stars"></a></td><td>agentscope-ai</td><td><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="8 merged PRs" src="https://img.shields.io/badge/PRs-8-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>RAG upload routing, multi-tenant context</td></tr>
+<tr><td><strong><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></strong></td><td><a href="https://github.com/bytedance/deer-flow/stargazers"><img src="assets/stars/bytedance/deer-flow.svg" alt="86,201 stars"></a></td><td>ByteDance</td><td><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img alt="5 merged PRs" src="https://img.shields.io/badge/PRs-5-white?style=social&amp;logo=git&amp;logoColor=669477"></a></td><td>Thread lifecycle, agent memory, message parsing</td></tr>
 </tbody>
 </table>
 
@@ -55,34 +51,16 @@
 <li><a href="https://github.com/QwenLM/qwen-code/pull/16495">Record OpenRouter routing backend and generation id</a></li>
 <li><a href="https://github.com/QwenLM/qwen-code/pull/16491">Name the active shell in the startup context</a></li>
 </ul>
-<p><strong>agentscope-ai · agentscope</strong></p>
+<p><strong>agentscope-ai · AgentScope</strong></p>
 <ul>
 <li><a href="https://github.com/agentscope-ai/agentscope/pull/3986">Route generic uploads by filename when no parser matches</a></li>
 <li><a href="https://github.com/agentscope-ai/agentscope/pull/3976">Keep other knowledge bases&#x27; context when one fails</a></li>
-</ul>
-<p><strong>pingdotgg · T3 Code</strong></p>
-<ul>
-<li><a href="https://github.com/pingdotgg/t3code/pull/41597">An unavailable work-log image keeps the 10rem strip instead of filling the row</a></li>
-</ul>
-<p><strong>Tencent · AI-Infra-Guard</strong></p>
-<ul>
-<li><a href="https://github.com/Tencent/AI-Infra-Guard/pull/742">Add 35 AI product CVE advisories from NVD</a></li>
-</ul>
-<p><strong>agentscope-ai · OpenJudge</strong></p>
-<ul>
-<li><a href="https://github.com/agentscope-ai/OpenJudge/pull/224">Send the evaluation prompt instead of the JSON system prompt</a></li>
-<li><a href="https://github.com/agentscope-ai/OpenJudge/pull/226">Reject non-finite numbers in JsonValidatorGrader</a></li>
-<li><a href="https://github.com/agentscope-ai/OpenJudge/pull/218">Stop JsonMatchGrader matching a missing key against null</a></li>
 </ul>
 <p><strong>ByteDance · DeerFlow</strong></p>
 <ul>
 <li><a href="https://github.com/bytedance/deer-flow/pull/8036">Evict in-memory runs when a thread is deleted</a></li>
 <li><a href="https://github.com/bytedance/deer-flow/pull/8146">Scope memory management to the named agent&#x27;s bucket</a></li>
 <li><a href="https://github.com/bytedance/deer-flow/pull/8066">Drop empty typed text blocks from user content</a></li>
-</ul>
-<p><strong>Yuan1z0825 · Nature Skills</strong></p>
-<ul>
-<li><a href="https://github.com/Yuan1z0825/nature-skills/pull/284">Accept ggsave(device = cairo_pdf) in editable-text check</a></li>
 </ul>
 </details>
 <!-- CONTRIBUTIONS:END -->
