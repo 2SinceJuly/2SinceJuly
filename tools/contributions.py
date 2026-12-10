@@ -10,15 +10,13 @@ from urllib.parse import urlencode
 
 # Featured repositories in profile display order.
 PROJECTS = {
-    "stablyai/orca": ("Orca", "stablyai", "Droid hooks, Claude plan labels, usage reporting", [47853, 47836, 47804]),
-    "morluto/rea": ("REA", "morluto", "Mach-O/IPS analysis, process sandbox, SQLite paging", [9570, 8469, 9331, 9108]),
-    "QwenLM/qwen-code": ("Qwen Code", "QwenLM", "MCP tool routing, telemetry, shell context", [15757, 16495, 16491]),
-    "agentscope-ai/agentscope": ("AgentScope", "agentscope-ai", "RAG upload routing, multi-tenant context", [3986, 3976]),
-    "bytedance/deer-flow": ("DeerFlow", "ByteDance", "Thread lifecycle, agent memory, message parsing", [8036, 8146, 8066]),
-    "pingdotgg/t3code": ("t3code", "pingdotgg", "Web chat UI, IME input, provider and update safety", [43293, 43214, 43684]),
-    "agentscope-ai/OpenJudge": ("OpenJudge", "agentscope-ai", "Grader config parity, JSON validation, multimodal prompts", [224, 218, 222]),
-    "Tencent/AI-Infra-Guard": ("AI-Infra-Guard", "Tencent", "AI product CVE advisories", [758]),
-    "Yuan1z0825/nature-skills": ("nature-skills", "Yuan1z0825", "Editable-text figure checks", [284]),
+    "QwenLM/qwen-code": ("Qwen Code", "QwenLM", "OAuth lock ownership, MCP tool discovery", [15661, 15757]),
+    "bytedance/deer-flow": ("DeerFlow", "ByteDance", "Subagent context, agent-scoped memory", [8167, 8146]),
+    "agentscope-ai/agentscope": ("AgentScope", "agentscope-ai", "Async media formatting, RAG failure isolation", [3929, 3976]),
+    "agentscope-ai/OpenJudge": ("OpenJudge", "agentscope-ai", "Multimodal evaluation, JSON grading", [224, 218]),
+    "Tencent/AI-Infra-Guard": ("AI-Infra-Guard", "Tencent", "AI product CVE advisory rules", [758, 741]),
+    "morluto/rea": ("REA", "morluto", "Evidence provenance, offline EVTX inventory", [9668, 9186]),
+    "stablyai/orca": ("Orca", "stablyai", "Agent launch races, bot memory upkeep", [51916, 51990]),
 }
 
 
@@ -77,7 +75,7 @@ def render(pages, owner):
         rows.append(
             f'<tr><td><strong><a href="{url}">{escape(display)}</a></strong></td><td>'
             f'<a href="{url}/stargazers"><img src="{star_badge}" alt="{stars[repo]:,} stars"></a></td>'
-            f'<td>{escape(org)}</td><td><a href="{url}/pulls?{search}"><img alt="{count} merged PR{_s(count)}"'
+            f'<td>{escape(org)}</td><td><a href="{url}/pulls?{search}"><img alt="{count} merged PR{_s(count)}" '
             f'src="https://img.shields.io/badge/PRs-{count}-white?style=social&amp;logo=git&amp;logoColor=669477">'
             f'</a></td><td>{escape(focus)}</td></tr>'
         )
