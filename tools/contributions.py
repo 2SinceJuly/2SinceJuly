@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
-# Featured repositories in profile display order.
+# Featured repositories. The table and highlights share the same star ranking.
 PROJECTS = {
     "QwenLM/qwen-code": ("Qwen Code", "QwenLM", "OAuth lock ownership, MCP tool discovery", [15661, 15757]),
     "bytedance/deer-flow": ("DeerFlow", "ByteDance", "Subagent context, agent-scoped memory", [8167, 8146]),
@@ -64,9 +64,8 @@ def render(pages, owner):
         raise ValueError("No public contributions returned")
 
     rows, highlights = [], []
-    for repo, (display, org, focus, pinned) in PROJECTS.items():
-        if repo not in projects:
-            continue
+    for repo in sorted(projects, key=lambda name: (-stars[name], name.casefold())):
+        display, org, focus, pinned = PROJECTS[repo]
         prs = projects[repo]
         url = f"https://github.com/{repo}"
         count = len(prs)
