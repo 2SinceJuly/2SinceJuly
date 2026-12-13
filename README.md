@@ -29,10 +29,10 @@
 
 > 🏅 [View Contributions →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
 
-⭐ **Main contributors to**
+#### 🌟 Main contributors to
 
-**[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**&nbsp;　`498.0K Stars🌟`　Contributor rank `#11 / 531`<br>
-**[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`178.9K Stars🌟`　Contributor rank `#16 / 1399`
+**[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**&nbsp;　498.0K Stars ⭐　Contributor rank **&#35;11**&nbsp;/&nbsp;531<br>
+**[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　178.9K Stars ⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
 
 #### 🔥 Projects I Contribute To
 
