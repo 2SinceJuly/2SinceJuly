@@ -95,6 +95,9 @@ if __name__ == "__main__":
     readme = Path("README.md")
     before = readme.read_text()
     start, end = "<!-- CONTRIBUTIONS:START -->", "<!-- CONTRIBUTIONS:END -->"
+    if start not in before and end not in before:
+        print("No contribution table in README.md. Skipping refresh.")
+        sys.exit(0)
     if before.count(start) != 1 or before.count(end) != 1 or before.index(start) >= before.index(end):
         raise ValueError("Invalid contribution markers")
     block = render(json.load(sys.stdin), sys.argv[1])

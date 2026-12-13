@@ -1,4 +1,4 @@
-name: Update Contributions
+name: Update GitHub Activity
 
 on:
   schedule:
@@ -15,29 +15,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Refresh contribution table
+      - name: Build public GitHub activity cards
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api graphql --paginate --slurp -F login="$GITHUB_REPOSITORY_OWNER" -f query='
-            query($login: String!, $endCursor: String) {
-              user(login: $login) {
-                pullRequests(first: 100, after: $endCursor, states: MERGED) {
-                  pageInfo { hasNextPage endCursor }
-                  nodes { number title repository { nameWithOwner isPrivate stargazerCount } }
-                }
-              }
-            }' > "$RUNNER_TEMP/merged.json"
-          python3 tools/contributions.py "$GITHUB_REPOSITORY_OWNER" < "$RUNNER_TEMP/merged.json"
+          python3 tools/activity.py "$GITHUB_REPOSITORY_OWNER"
+          git diff --exit-code HEAD -- README.md
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/stars/
+          git add assets/github-stats.svg assets/github-languages.svg
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore(profile): refresh contribution list"
+            git commit -m "chore(profile): refresh GitHub activity cards"
             git push
           fi
