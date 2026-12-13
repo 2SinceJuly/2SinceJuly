@@ -29,16 +29,10 @@
 
 > 🏅 [View Contributions →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
 
-**I’m one of the main contributors to both [REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) and [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly).**
+⭐ **Main contributors to**
 
-<!-- PROJECT-RANKS:START -->
-
-<table>
-<tr><td><strong><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly">REA</a></strong></td><td><code>498.0K Stars🌟</code></td><td>Contributor rank <code>#13 / 440</code></td></tr>
-<tr><td><strong><a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly">Orca</a></strong></td><td><code>178.9K Stars🌟</code></td><td>Contributor rank <code>#22 / 471</code></td></tr>
-</table>
-
-<!-- PROJECT-RANKS:END -->
+**[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**&nbsp;　`498.0K Stars🌟`　Contributor rank `#11 / 531`<br>
+**[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`178.9K Stars🌟`　Contributor rank `#16 / 1399`
 
 #### 🔥 Projects I Contribute To
 

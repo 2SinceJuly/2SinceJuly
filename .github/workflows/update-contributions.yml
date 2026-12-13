@@ -23,10 +23,10 @@ jobs:
           python3 tools/activity.py "$GITHUB_REPOSITORY_OWNER"
           git diff --exit-code HEAD -- README.md
 
-      - name: Refresh featured project stars and contributor ranks
+      - name: Refresh featured project stars
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/project_ranks.py "$GITHUB_REPOSITORY_OWNER"
+        run: python3 tools/project_ranks.py
 
       - name: Commit and push
         run: |
@@ -36,6 +36,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore(profile): refresh GitHub activity and project ranks"
+            git commit -m "chore(profile): refresh GitHub activity and project stars"
             git push
           fi
