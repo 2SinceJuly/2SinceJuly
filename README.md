@@ -25,20 +25,20 @@
 </td>
 <td width="524" valign="top">
 
-#### 💻 Open Source Experience
+#### &#8198;&#8202;💻&#8202;&#8198; Open Source Experience
 
-> 🏅 [View Contributions →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
+&#8198;&#8202;🏅&#8202;&#8198; [View Contributions →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
 
-#### <img src="./assets/star.png" width="22" height="22" align="absmiddle" alt="🌟"> Main contributors to
+#### &#8198;&#8202;🌟&#8202;&#8198; Main contributors to
 
 <a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="22" height="22" align="absmiddle"> <strong>REA</strong></a>&nbsp;　498.0K Stars ⭐　Contributor rank **&#35;11**&nbsp;/&nbsp;531<br>
-<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="./assets/orca.png" alt="" width="22" height="22" align="absmiddle"> <strong>Orca</strong></a>　178.9K Stars &thinsp;⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
+<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="./assets/orca.png" alt="" width="22" height="22" align="absmiddle"> <strong>Orca</strong></a>　178.9K Stars &thinsp;&#8202;&#8202;⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
 
-#### <img src="./assets/fire.png" width="22" height="22" align="absmiddle" alt="🔥"> Projects I Contribute To
+#### &#8198;&#8202;🔥&#8202;&#8198; Projects I Contribute To
 
 <img src="./assets/alibaba.svg" width="112" height="22" alt="Alibaba" align="absmiddle"> [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [AgentScope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
 <img src="./assets/bytedance.svg" width="112" height="22" alt="ByteDance" align="absmiddle"> [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
-<img src="./assets/tencent-icon.png" width="22" height="22" alt="" align="absmiddle"><img src="./assets/tencent-name.svg" width="90" height="22" alt="Tencent" align="absmiddle"> [AI&#8209;Infra&#8209;Guard](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)
+<img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="22" height="22" alt="" align="absmiddle"><img src="./assets/tencent-name.svg" width="90" height="22" alt="Tencent" align="absmiddle"> [AI&#8209;Infra&#8209;Guard](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)
 
 </td>
 </tr>
