@@ -31,8 +31,8 @@
 
 #### 🌟 Main contributors to
 
-**[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**&nbsp;　498.0K Stars ⭐　Contributor rank **&#35;11**&nbsp;/&nbsp;531<br>
-**[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　178.9K Stars ⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
+<a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="20" height="20" align="absmiddle"> <strong>REA</strong></a>&nbsp;　498.0K Stars ⭐　Contributor rank **&#35;11**&nbsp;/&nbsp;531<br>
+<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="./assets/orca.png" alt="" width="20" height="20" align="absmiddle"> <strong>Orca</strong></a>　178.9K Stars ⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
 
 #### 🔥 Projects I Contribute To
 
