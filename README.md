@@ -31,8 +31,8 @@
 
 <!-- PROJECT-RANKS:START -->
 
-⭐ **[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`497,978 stars`　Contributor rank `#14 / 436`<br>
-⭐ **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`178,881 stars`　Contributor rank `#17 / 467`
+⭐ **[REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`497,981 stars`　Contributor rank `#14 / 436`<br>
+⭐ **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)**　`178,882 stars`　Contributor rank `#17 / 467`
 
 <!-- PROJECT-RANKS:END -->
 
