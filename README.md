@@ -29,6 +29,8 @@
 
 > 🏅 [View Contributions →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
 
+**I’m one of the main contributors to both [REA](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) and [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly).**
+
 <!-- PROJECT-RANKS:START -->
 
 <table>
