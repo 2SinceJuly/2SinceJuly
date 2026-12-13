@@ -1,4 +1,4 @@
-# 2SinceJuly
+# h1ccup
 
 #### Student building AI agents · Creator of SkyDot · Contributor to REA, Qwen Code, …
 
