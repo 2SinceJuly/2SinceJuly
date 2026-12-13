@@ -36,9 +36,9 @@
 
 #### &#8198;&#8202;🔥&#8202;&#8198; Projects I Contribute To
 
-<img src="./assets/alibaba.svg" width="112" height="22" alt="Alibaba" align="absmiddle"> [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [AgentScope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
-<img src="./assets/bytedance.svg" width="112" height="22" alt="ByteDance" align="absmiddle"> [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
-<img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="22" height="22" alt="" align="absmiddle"><img src="./assets/tencent-name.svg" width="90" height="22" alt="Tencent" align="absmiddle"> [AI&#8209;Infra&#8209;Guard](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)
+<img src="./assets/alibaba.svg" width="108" height="22" alt="Alibaba" align="absmiddle"> [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [AgentScope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) · [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
+<img src="./assets/bytedance.svg" width="108" height="22" alt="ByteDance" align="absmiddle"> [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
+<img src="./assets/tencent-brand.svg" width="108" height="22" alt="Tencent" align="absmiddle"> [AI&#8209;Infra&#8209;Guard](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)
 
 </td>
 </tr>
