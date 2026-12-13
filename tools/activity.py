@@ -9,7 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 DISPLAY_NAME = "h1ccup"
 SUMMARY = """
-query($login:String!, $prs:String!, $issues:String!) {
+query($login:String!) {
   user(login:$login) {
     followers {totalCount}
     contributionsCollection {
@@ -23,8 +23,6 @@ query($login:String!, $prs:String!, $issues:String!) {
       }
     }
   }
-  prs:search(query:$prs, type:ISSUE, first:1) {issueCount}
-  issues:search(query:$issues, type:ISSUE, first:1) {issueCount}
 }
 """
 OWNED = """
@@ -79,9 +77,22 @@ def public_count(rows):
     return sum(row["contributions"]["totalCount"] for row in rows if not row["repository"]["isPrivate"])
 
 
+def authored_count(login, kind):
+    # Validate the search result type before publishing a count with the Actions token.
+    search = ["gh", "api", "--method", "GET", "search/issues",
+              "-f", f"q=is:{kind} is:public author:{login}", "-f", "per_page=1"]
+    result = json.loads(subprocess.check_output(search))
+    if result["incomplete_results"]:
+        raise RuntimeError(f"Incomplete {kind} search")
+    if result["total_count"]:
+        sample = result["items"][0]
+        if ("pull_request" in sample) != (kind == "pr") or sample["user"]["login"].casefold() != login.casefold():
+            raise RuntimeError(f"Unexpected {kind} search results for {login}")
+    return result["total_count"]
+
+
 def fetch(login):
-    data = query(SUMMARY, login=login, prs=f"author:{login} is:public is:pr",
-                 issues=f"author:{login} is:public is:issue")
+    data = query(SUMMARY, login=login)
     activity = data["user"]["contributionsCollection"]
     commits = public_count(activity["commitContributionsByRepository"])
     reviews = public_count(activity["pullRequestReviewContributionsByRepository"])
@@ -90,7 +101,7 @@ def fetch(login):
     unique = {repo["nameWithOwner"].casefold(): repo for repo in owned + contributed}
     languages = Counter(repo["primaryLanguage"]["name"] for repo in unique.values() if repo["primaryLanguage"])
     stats = [sum(repo["stargazerCount"] for repo in owned), commits,
-             data["prs"]["issueCount"], data["issues"]["issueCount"], len(unique)]
+             authored_count(login, "pr"), authored_count(login, "issue"), len(unique)]
     return stats, languages, reviews, data["user"]["followers"]["totalCount"]
 
 
