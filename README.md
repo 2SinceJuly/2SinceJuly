@@ -10,9 +10,9 @@
 
 #### 🌱 Internship Experience
 
-<strong>Alibaba Cainiao</strong>　　<code>Full-Stack</code>　<code>2026.8 to Present</code>
+<strong>Alibaba Cainiao</strong>　　<code>Full-Stack</code>　<code>2026.08 to Present</code>
 
-<strong>Shanghai Shihuo</strong>&#8196;&#8202;　<code>&nbsp;AI Agent&nbsp;</code>　<code>2026.3 to 7</code>
+<strong>Shanghai Shihuo</strong>&#8196;&#8202;　<code>&nbsp;AI Agent&nbsp;</code>　<code>2026.03 to 07</code>
 
 <strong>Shanghai MuData</strong>　<code>&nbsp;Frontend&nbsp;</code>　<code>2025.10 to 12</code>
 
