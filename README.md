@@ -10,11 +10,11 @@
 
 #### 🌱 Internship Experience
 
-<strong>阿里菜鸟无人车</strong>　<code>Full-Stack</code>　<code>2026.08–至今</code>
+<strong>Alibaba Cainiao</strong>　　<code>Full-Stack</code>　<code>2026.8 to Present</code>
 
-<strong>上海识货电商　</strong>　<code>&nbsp;AI Agent&nbsp;</code>　<code>2026.03–07</code>
+<strong>Shanghai Shihuo</strong>&#8196;&#8202;　<code>&nbsp;AI Agent&nbsp;</code>　<code>2026.3 to 7</code>
 
-<strong>上海沐数科技　</strong>　<code>&nbsp;Frontend&nbsp;</code>　<code>2025.10–12</code>
+<strong>Shanghai MuData</strong>　<code>&nbsp;Frontend&nbsp;</code>　<code>2025.10 to 12</code>
 
 #### 🏆 获奖
 
