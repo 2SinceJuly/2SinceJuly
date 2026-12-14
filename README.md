@@ -44,10 +44,7 @@
 
 ## ✍️ Blog
 
-On <a href="https://sinzjuly.eu.cc/"><img src="./assets/links/blog.svg" width="92" height="22" align="absmiddle" alt="h1ccup Blog"></a>, I write in Chinese about AI coding tools, internships, and Kaggle competitions.
-
-- `2026-12-06` <a href="https://sinzjuly.eu.cc/gemma-4/"><img src="./assets/links/kaggle-post.svg" width="263" height="22" align="absmiddle" alt="从铜牌到银牌，原来我也能打 Kaggle"></a>
-- `2026-07-11` <a href="https://sinzjuly.eu.cc/blog/superpowers-vs-matt-pocock-skills/"><img src="./assets/links/skills-post.svg" width="337" height="22" align="absmiddle" alt="Superpowers 和 Matt Pocock Skills 的使用对比"></a>
+<a href="https://sinzjuly.eu.cc/"><img src="./assets/links/blog.svg" width="92" height="22" align="absmiddle" alt="h1ccup Blog"></a> · I write to understand.
 
 ## 🚀 New
 
