@@ -42,10 +42,6 @@
 </tr>
 </table>
 
-## ✍️ Blog
-
-<a href="https://sinzjuly.eu.cc/"><img src="./assets/links/blog.svg" width="92" height="22" align="absmiddle" alt="h1ccup Blog"></a> · I write to understand.
-
 ## 🚀 New
 
 <p align="center">
