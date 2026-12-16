@@ -7,7 +7,7 @@ import subprocess
 def refresh(readme):
     text = readme.read_text(encoding="utf-8")
     for repo in ("morluto/rea", "stablyai/orca"):
-        pattern = rf"https://github\.com/{re.escape(repo)}/pulls\?[^\n]*?(\d+\.\d)K Stars"
+        pattern = rf'href="https://github\.com/{re.escape(repo)}"[^\n]*?(\d+\.\d)K Stars'
         matches = list(re.finditer(pattern, text))
         if len(matches) != 1:
             raise ValueError(f"Expected one star count for {repo}")

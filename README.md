@@ -29,8 +29,8 @@
 
 #### &#8198;&#8202;🌟&#8202;&#8198; Main contributors to
 
-<a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="22" height="22" align="absmiddle"> <strong>REA</strong></a>&nbsp;&#8202;　501.1K Stars ⭐　Contributor rank **&#35;7**&nbsp;/&nbsp;582<br>
-<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><img src="./assets/orca.png" alt="" width="22" height="22" align="absmiddle"> <strong>Orca</strong></a>　187.4K Stars ⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
+<a href="https://github.com/morluto/rea"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="22" height="22" align="absmiddle"> <strong>REA</strong></a>&nbsp;&#8202;　501.1K Stars ⭐　Contributor rank **&#35;7**&nbsp;/&nbsp;582<br>
+<a href="https://github.com/stablyai/orca"><img src="./assets/orca.png" alt="" width="22" height="22" align="absmiddle"> <strong>Orca</strong></a>　187.4K Stars ⭐　Contributor rank **&#35;16**&nbsp;/&nbsp;1399
 
 #### &#8198;&#8202;🔥&#8202;&#8198; Projects I Contribute To
 
