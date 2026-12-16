@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-labelledby="title details">
   <title id="title">Top Languages by Repo</title>
-  <desc id="details">Primary languages of public original repositories owned or contributed to. Python 12, TypeScript 11, Rust 3, Java 2, JavaScript 1</desc>
+  <desc id="details">Primary languages of public original repositories owned or contributed to. Python 12, TypeScript 11, Rust 3, Java 2, Other 2</desc>
   <style>
     text {font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; fill:#213d36}
     .panel {fill:#edf8f2;stroke:#c9e5d7}
@@ -33,24 +33,24 @@
   <text class="title" x="27" y="42">Top Languages by Repo</text>
   <rect class="c0" x="28" y="76" width="14" height="14" rx="3"/>
   <text x="54" y="89">Python</text>
-  <text x="236" y="89" text-anchor="end" class="number">41.4%</text>
-  <circle class="c0" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="40.72931 59.27069" transform="rotate(-88.83000 361 150)"/>
+  <text x="236" y="89" text-anchor="end" class="number">40.0%</text>
+  <circle class="c0" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="39.35000 60.65000" transform="rotate(-88.83000 361 150)"/>
   <rect class="c1" x="28" y="109" width="14" height="14" rx="3"/>
   <text x="54" y="122">TypeScript</text>
-  <text x="236" y="122" text-anchor="end" class="number">37.9%</text>
-  <circle class="c1" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="37.28103 62.71897" transform="rotate(60.13552 361 150)"/>
+  <text x="236" y="122" text-anchor="end" class="number">36.7%</text>
+  <circle class="c1" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="36.01667 63.98333" transform="rotate(55.17000 361 150)"/>
   <rect class="c2" x="28" y="142" width="14" height="14" rx="3"/>
   <text x="54" y="155">Rust</text>
-  <text x="236" y="155" text-anchor="end" class="number">10.3%</text>
-  <circle class="c2" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="9.69483 90.30517" transform="rotate(196.68724 361 150)"/>
+  <text x="236" y="155" text-anchor="end" class="number">10.0%</text>
+  <circle class="c2" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="9.35000 90.65000" transform="rotate(187.17000 361 150)"/>
   <rect class="c3" x="28" y="175" width="14" height="14" rx="3"/>
   <text x="54" y="188">Java</text>
-  <text x="236" y="188" text-anchor="end" class="number">6.9%</text>
-  <circle class="c3" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="6.24655 93.75345" transform="rotate(233.92862 361 150)"/>
+  <text x="236" y="188" text-anchor="end" class="number">6.7%</text>
+  <circle class="c3" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="6.01667 93.98333" transform="rotate(223.17000 361 150)"/>
   <rect class="c4" x="28" y="208" width="14" height="14" rx="3"/>
-  <text x="54" y="221">JavaScript</text>
-  <text x="236" y="221" text-anchor="end" class="number">3.4%</text>
-  <circle class="c4" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="2.93103 97.06897" transform="rotate(258.51724 361 150)"/>
-  <text class="total" x="361" y="151" text-anchor="middle">29</text>
+  <text x="54" y="221">Other</text>
+  <text x="236" y="221" text-anchor="end" class="number">6.7%</text>
+  <circle class="c4" style="fill:none" r="62" cx="361" cy="150" stroke-width="27" pathLength="100" stroke-dasharray="6.01667 93.98333" transform="rotate(247.17000 361 150)"/>
+  <text class="total" x="361" y="151" text-anchor="middle">30</text>
   <text class="muted" x="361" y="171" text-anchor="middle">repos</text>
 </svg>
