@@ -42,29 +42,6 @@
 </tr>
 </table>
 
-## 🚀 New
-
-<p align="center">
-  <a href="https://github.com/2SinceJuly/SkyDot">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/skydot-mobile.png">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skydot-new.png">
-      <source media="(max-width: 600px)" srcset="./assets/skydot-mobile.svg">
-      <img src="./assets/skydot-new.svg" alt="SkyDot — Your AI team, self-hosted." width="1200">
-    </picture>
-  </a>
-</p>
-
-- ☁️ <a href="https://github.com/2SinceJuly/SkyDot"><img src="./assets/links/skydot.svg" width="56" height="22" align="absmiddle" alt="SkyDot"></a> is a self-hosted AI assistant for individuals and small teams. Give a Dot a workspace, schedule a weekly report, or ask several Dots to work together.
-- Try the <a href="https://skydot.eu.cc/"><img src="./assets/links/desktop.svg" width="105" height="22" align="absmiddle" alt="desktop demo"></a> or <a href="https://skydot.eu.cc/mobile"><img src="./assets/links/mobile.svg" width="94" height="22" align="absmiddle" alt="mobile demo"></a>, or <a href="https://github.com/2SinceJuly/SkyDot#自己部署"><img src="./assets/links/deploy.svg" width="100" height="22" align="absmiddle" alt="run it yourself"></a>.
-
-<details>
-<summary><strong>Watch the 33-second SkyDot demo</strong></summary>
-
-https://github.com/user-attachments/assets/07e4a525-f97b-4eac-8181-ece9ecd25c05
-
-</details>
-
 ## 📊 GitHub Activity
 
 <p align="center">
