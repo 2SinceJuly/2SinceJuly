@@ -98,6 +98,52 @@ def fetch(login):
              authored_count(login, "pr"), authored_count(login, "issue"), len(unique)]
     return stats
 
+
+def scale_columns(svg, factor=1.6):
+    """Scale the visible rise above the base in the upstream animated calendar."""
+    # Preserve idle days, axes, language wheel and totals verbatim.
+    def resize(match):
+        group = ET.fromstring(match.group())
+        movement = group.find('animateTransform')
+        if movement is None:
+            return match.group()
+        start, finish = movement.get('values').split(';')
+        x, floor = start.split()
+        rise = float(floor) - float(finish.split()[1])
+        if rise <= 0:
+            return match.group()
+        # Leave space above the tallest days, including the week at the back.
+        # The lower-left radar label sits over the back row of the calendar.
+        clearance = 494 if 770 <= float(x) <= 910 else 14
+        limit = min(158, float(floor) - clearance)
+        height = rise * factor
+        if height > 105:
+            height = 105 + 53 * (1 - math.exp(-(height - 105) / 53))
+        height = min(height, max(rise, limit))
+        endpoint = f'{x} {float(floor) - height:.2f}'
+        group.set('transform', f'translate({endpoint})')
+        movement.set('values', f'{start};{endpoint}')
+        sides = group.findall("rect[animate]")
+        if len(sides) != 2:
+            raise ValueError('Unexpected calendar column')
+        for side in sides:
+            animation = side.find("animate[@attributeName='height']")
+            base, old = animation.get('values').split(';')
+            # Translate the top and extend both faces by the same screen distance.
+            depth = float(re.search(r'scale\(1 ([\d.]+)\)',side.get('transform'))[1])
+            new = f'{float(old) + (height - rise) / depth:.2f}'
+            side.set('height', new)
+            animation.set('values', f'{base};{new}')
+        return ET.tostring(group, encoding='unicode')
+
+    column = (r'<g transform="translate\([\d.]+ -?[\d.]+\)">'
+              r'(?:<animateTransform [^>]*></animateTransform>)?<rect [^<]*>.*?</g>')
+    svg, days = re.subn(column, resize, svg)
+    if not 350 <= days <= 378:
+        raise ValueError(f'Expected an annual contribution grid, got {days} days')
+    return svg
+
+
 # Layout and logarithmic grid from github-profile-3d-contrib 0.7.0.
 def customize(svg, stats):
     stars, commits, prs, issues, repos = stats
@@ -132,6 +178,7 @@ def customize(svg, stats):
     svg, count = re.subn(r'(<g class="axis"><line [^>]+></line>)<text .*?</text>',axis_text,svg)
     if count != 5:
         raise ValueError('Invalid radar axes')
+    svg = scale_columns(svg)
     ET.fromstring(svg)
     return svg
 
