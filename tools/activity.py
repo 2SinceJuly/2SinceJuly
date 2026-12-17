@@ -99,7 +99,7 @@ def fetch(login):
     return stats
 
 
-def scale_columns(svg, factor=1.6):
+def scale_columns(svg):
     """Scale the visible rise above the base in the upstream animated calendar."""
     # Preserve idle days, axes, language wheel and totals verbatim.
     def resize(match):
@@ -116,10 +116,8 @@ def scale_columns(svg, factor=1.6):
         # The lower-left radar label sits over the back row of the calendar.
         clearance = 494 if 770 <= float(x) <= 910 else 14
         limit = min(158, float(floor) - clearance)
-        height = rise * factor
-        if height > 105:
-            height = 105 + 53 * (1 - math.exp(-(height - 105) / 53))
-        height = min(height, max(rise, limit))
+        # A consistent power scale makes quieter days visible and softens peaks.
+        height = min(76 * (rise / 47.5) ** 0.68, limit)
         endpoint = f'{x} {float(floor) - height:.2f}'
         group.set('transform', f'translate({endpoint})')
         movement.set('values', f'{start};{endpoint}')
@@ -142,6 +140,27 @@ def scale_columns(svg, factor=1.6):
     if not 350 <= days <= 378:
         raise ValueError(f'Expected an annual contribution grid, got {days} days')
     return svg
+
+
+def center_footer(svg):
+    """Keep the generator's total and date range, without the star and fork counters."""
+    start = svg.rfind('<g><text ')
+    if start < 0:
+        raise ValueError('Missing contribution footer')
+    footer = ET.fromstring(svg[start:svg.rindex('</svg>')])
+    if len(footer) != 7 or footer[1].text != 'contributions':
+        raise ValueError('Unexpected contribution footer')
+    total, label = footer[:2]
+    total.set('x', '50%')
+    total.set('text-anchor', 'middle')
+    # A single text run centers the combined width even as the digit count changes.
+    span = ET.SubElement(total, 'tspan', {
+        'style': label.get('style') + ' font-weight: normal;',
+        'fill': label.get('fill'), 'dx': '10',
+    })
+    span.text = label.text
+    del footer[1:-1]
+    return svg[:start] + ET.tostring(footer, encoding='unicode') + '</svg>'
 
 
 # Layout and logarithmic grid from github-profile-3d-contrib 0.7.0.
@@ -178,7 +197,7 @@ def customize(svg, stats):
     svg, count = re.subn(r'(<g class="axis"><line [^>]+></line>)<text .*?</text>',axis_text,svg)
     if count != 5:
         raise ValueError('Invalid radar axes')
-    svg = scale_columns(svg)
+    svg = center_footer(scale_columns(svg))
     ET.fromstring(svg)
     return svg
 
