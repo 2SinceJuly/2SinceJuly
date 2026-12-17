@@ -1,41 +1,33 @@
 name: Update GitHub Activity
-
 on:
   schedule:
-    - cron: "40 19 * * *"
+    - cron: '40 19 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
   issues: read
   pull-requests: read
-
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Build public GitHub activity cards
+      - uses: yoshi389111/github-profile-3d-contrib@0c65111d31fe6b7c1c40b63bc307efc844fa4d2b # 0.7.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Refresh radar and REA stars
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 tools/activity.py "$GITHUB_REPOSITORY_OWNER"
-          git diff --exit-code HEAD -- README.md
-
-      - name: Refresh featured project stars
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/project_ranks.py
-
-      - name: Commit and push
+          python3 tools/project_ranks.py
+      - name: Commit updated profile
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/github-stats.svg assets/github-languages.svg
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore(profile): refresh GitHub activity and project stars"
+          git add README.md profile-3d-contrib/profile-green-animate.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh public stats and contribution graph"
             git push
           fi

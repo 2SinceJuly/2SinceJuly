@@ -1,4 +1,4 @@
-"""Refresh only the star counts on the two featured project lines."""
+"""Refresh only the featured REA star count."""
 from pathlib import Path
 import re
 import subprocess
@@ -6,7 +6,7 @@ import subprocess
 
 def refresh(readme):
     text = readme.read_text(encoding="utf-8")
-    for repo in ("morluto/rea", "stablyai/orca"):
+    for repo in ("morluto/rea",):
         pattern = rf'href="https://github\.com/{re.escape(repo)}"[^\n]*?(\d+\.\d)K Stars'
         matches = list(re.finditer(pattern, text))
         if len(matches) != 1:
