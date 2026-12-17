@@ -6,18 +6,15 @@
 
 ## 🔥 Projects I Contribute To
 
-<img src="./assets/morluto.svg" width="108" height="22" alt="morluto" align="absmiddle"> [REA](https://github.com/morluto/rea)<br>
-<img src="./assets/alibaba.svg" width="108" height="22" alt="Alibaba" align="absmiddle"> [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)&#8239;·&#8239;[AgentScope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly) <picture><source media="(max-width: 560px)" srcset="./assets/project-gap.svg"><img src="./assets/project-dot.svg" alt=""></picture>&nbsp;[OpenJudge](https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)&#8239;·&#8239;[Open&nbsp;Guardrail](https://github.com/alibaba/open-guardrail)<br>
-<img src="./assets/bytedance.svg" width="108" height="22" alt="ByteDance" align="absmiddle"> [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
-<img src="./assets/tencent-brand.svg" width="108" height="22" alt="Tencent" align="absmiddle"> [AI&#8209;Infra&#8209;Guard](https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly)<br>
-<img src="./assets/apache.svg" width="108" height="22" alt="Apache" align="absmiddle"> [Flink&nbsp;Agents](https://github.com/apache/flink-agents/pulls?q=is%3Apr+is%3Aopen+author%3A2SinceJuly)<br>
-<img src="./assets/stably.svg" width="108" height="22" alt="Stably" align="absmiddle"> [Orca](https://github.com/stablyai/orca)
+<p>
+<a href="https://github.com/morluto/rea"><picture><source media="(max-width: 720px)" srcset="./assets/grid/rea-small.svg"><img width="33%" src="./assets/grid/rea.svg" alt="REA · morluto"></picture></a><a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/qwen-small.svg"><img width="33%" src="./assets/grid/qwen.svg" alt="Qwen Code · Alibaba"></picture></a><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/agentscope-small.svg"><img width="33%" src="./assets/grid/agentscope.svg" alt="AgentScope · Alibaba"></picture></a><br>
+<a href="https://github.com/agentscope-ai/OpenJudge/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/openjudge-small.svg"><img width="33%" src="./assets/grid/openjudge.svg" alt="OpenJudge · Alibaba"></picture></a><a href="https://github.com/alibaba/open-guardrail"><picture><source media="(max-width: 720px)" srcset="./assets/grid/guardrail-small.svg"><img width="33%" src="./assets/grid/guardrail.svg" alt="Open Guardrail · Alibaba"></picture></a><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/deerflow-small.svg"><img width="33%" src="./assets/grid/deerflow.svg" alt="DeerFlow · ByteDance"></picture></a><br>
+<a href="https://github.com/Tencent/AI-Infra-Guard/pulls?q=is%3Apr+is%3Amerged+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/infra-small.svg"><img width="33%" src="./assets/grid/infra.svg" alt="AI-Infra-Guard · Tencent"></picture></a><a href="https://github.com/apache/flink-agents/pulls?q=is%3Apr+is%3Aopen+author%3A2SinceJuly"><picture><source media="(max-width: 720px)" srcset="./assets/grid/flink-small.svg"><img width="33%" src="./assets/grid/flink.svg" alt="Flink Agents · Apache"></picture></a><a href="https://github.com/stablyai/orca"><picture><source media="(max-width: 720px)" srcset="./assets/grid/orca-small.svg"><img width="33%" src="./assets/grid/orca.svg" alt="Orca · Stably"></picture></a>
+</p>
 
 ## 🌱 Internship Experience
 
-<strong>Alibaba Cainiao</strong>　　 <code>Full-Stack</code> · <code>2026.08–Now</code><br>
-<strong>Shanghai Shihuo</strong>　&#8196;&#8202; <code>&nbsp;AI&nbsp;Agent&nbsp;</code> · <code>2026.03–07</code><br>
-<strong>Shanghai MuData</strong>　 <code>&nbsp;Frontend&nbsp;</code> · <code>2025.10–12</code>
+<picture><source media="(max-width: 720px)" srcset="./assets/grid/internships-small.svg"><img width="100%" src="./assets/grid/internships.svg" alt="Alibaba Cainiao / Full-Stack / 2026.08 – Now · Shanghai Shihuo / AI Agent / 2026.03 – 07 · Shanghai MuData / Frontend / 2025.10 – 12"></picture>
 
 ## 🛏️ 生活在 GitHub 上
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 350 150" width="350" height="150" role="img" aria-labelledby="t">
+<title id="t">Alibaba Cainiao / Full-Stack / 2026.08 – Now · Shanghai Shihuo / AI Agent / 2026.03 – 07 · Shanghai MuData / Frontend / 2025.10 – 12</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
+.link{fill:#0969da;font-weight:600}.bold{fill:#1f2328;font-weight:600}.line{stroke:#d1d9e0}.dot{fill:#fff;stroke:#969fa9;stroke-width:1.6}.now{fill:#1a7f37}
+@media(prefers-color-scheme:dark){text{fill:#a5b0bb}.link{fill:#58a6ff}.bold{fill:#f0f6fc}.line{stroke:#3d444d}.dot{fill:#0d1117;stroke:#9198a1}.now{fill:#3fb950}}
+</style>
+<path class="line" d="M9 16V120" stroke-width="1.2"/><circle cx="9" cy="16" r="8" fill="#2da44e" fill-opacity=".14"/><circle cx="9" cy="16" r="4.5" class="now"/>
+<text x="27" y="21" class="bold" font-size="15">Alibaba Cainiao</text>
+<text x="27" y="40" font-size="13">Full-Stack</text>
+<text text-anchor="end" x="345" y="21" font-size="13">2026.08 – Now</text><circle cx="9" cy="68" r="4" class="dot"/>
+<text x="27" y="73" class="bold" font-size="15">Shanghai Shihuo</text>
+<text x="27" y="92" font-size="13">AI Agent</text>
+<text text-anchor="end" x="345" y="73" font-size="13">2026.03 – 07</text><circle cx="9" cy="120" r="4" class="dot"/>
+<text x="27" y="125" class="bold" font-size="15">Shanghai MuData</text>
+<text x="27" y="144" font-size="13">Frontend</text>
+<text text-anchor="end" x="345" y="125" font-size="13">2025.10 – 12</text>
+</svg>
