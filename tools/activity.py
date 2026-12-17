@@ -135,7 +135,7 @@ def scale_columns(svg):
         return ET.tostring(group, encoding='unicode')
 
     column = (r'<g transform="translate\([\d.]+ -?[\d.]+\)">'
-              r'(?:<animateTransform [^>]*></animateTransform>)?<rect [^<]*>.*?</g>')
+              r'(?:<animateTransform [^>]*/>|<animateTransform [^>]*></animateTransform>)?<rect [^<]*>.*?</g>')
     svg, days = re.subn(column, resize, svg)
     if not 350 <= days <= 378:
         raise ValueError(f'Expected an annual contribution grid, got {days} days')
@@ -148,19 +148,27 @@ def center_footer(svg):
     if start < 0:
         raise ValueError('Missing contribution footer')
     footer = ET.fromstring(svg[start:svg.rindex('</svg>')])
-    if len(footer) != 7 or footer[1].text != 'contributions':
+    # The previous layout has seven footer nodes; newer snapshots already have
+    # the total and date as two nodes, which is also valid.
+    if not footer:
         raise ValueError('Unexpected contribution footer')
-    total, label = footer[:2]
-    total.set('x', '50%')
-    total.set('text-anchor', 'middle')
-    # A single text run centers the combined width even as the digit count changes.
-    span = ET.SubElement(total, 'tspan', {
-        'style': label.get('style') + ' font-weight: normal;',
-        'fill': label.get('fill'), 'dx': '10',
-    })
-    span.text = label.text
-    del footer[1:-1]
+    total = footer[0]
+    if not total.text or not total.text.strip().isdigit():
+        raise ValueError('Unexpected contribution footer total')
+    if len(footer) == 7 and footer[1].text == 'contributions':
+        label = footer[1]
+        total.set('x', '50%')
+        total.set('text-anchor', 'middle')
+        span = ET.SubElement(total, 'tspan', {
+            'style': label.get('style') + ' font-weight: normal;',
+            'fill': label.get('fill'), 'dx': '10',
+        })
+        span.text = label.text
+        del footer[1:-1]
+    elif len(footer) != 2 or 'contributions' not in ''.join(total.itertext()):
+        raise ValueError('Unexpected contribution footer')
     return svg[:start] + ET.tostring(footer, encoding='unicode') + '</svg>'
+
 
 
 # Layout and logarithmic grid from github-profile-3d-contrib 0.7.0.
