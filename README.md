@@ -6,7 +6,7 @@
 
 ## 💻 Open Source Experience
 
-<a href="https://github.com/morluto/rea"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="22" height="22" align="absmiddle"> <strong>REA</strong></a>　501.8K Stars ⭐　Contributor&nbsp;rank **&#35;7**&nbsp;/&nbsp;582
+<a href="https://github.com/morluto/rea"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="" width="22" height="22" align="absmiddle"> <strong>REA</strong></a>　502.0K Stars ⭐　Contributor&nbsp;rank **&#35;7**&nbsp;/&nbsp;582
 
 #### 🔥 Projects I Contribute To
 
