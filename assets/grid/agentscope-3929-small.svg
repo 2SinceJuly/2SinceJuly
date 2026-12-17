@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 99 21" width="99" height="21" role="img" aria-labelledby="t">
+<title id="t">Merged #3929 · Move synchronous media reads off the event loop in message formatters · +440 −204 across 18 files</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
+.link{fill:#0969da;font-weight:600}.bold{fill:#1f2328;font-weight:600}.line{stroke:#d1d9e0}.dot{fill:#fff;stroke:#969fa9;stroke-width:1.6}.now{fill:#1a7f37}
+@media(prefers-color-scheme:dark){text{fill:#a5b0bb}.link{fill:#58a6ff}.bold{fill:#f0f6fc}.line{stroke:#3d444d}.dot{fill:#0d1117;stroke:#9198a1}.now{fill:#3fb950}}
+</style>
+<style>.ref{fill:#8250df;font-variant-numeric:tabular-nums}.topic{fill:#424b56}@media(prefers-color-scheme:dark){.ref{fill:#bd9cff}.topic{fill:#c9d1d9}}</style><text x="47" y="14.5" font-size="10.8" text-anchor="middle" class="ref">Async media</text>
+</svg>

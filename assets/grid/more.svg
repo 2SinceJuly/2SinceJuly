@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 23" width="40" height="23" role="img" aria-labelledby="t">
+<title id="t">All merged PRs</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
+.link{fill:#0969da;font-weight:600}.bold{fill:#1f2328;font-weight:600}.line{stroke:#d1d9e0}.dot{fill:#fff;stroke:#969fa9;stroke-width:1.6}.now{fill:#1a7f37}
+@media(prefers-color-scheme:dark){text{fill:#a5b0bb}.link{fill:#58a6ff}.bold{fill:#f0f6fc}.line{stroke:#3d444d}.dot{fill:#0d1117;stroke:#9198a1}.now{fill:#3fb950}}
+</style>
+<circle cx="6.039999999999999" cy="11.5" r="1.6" fill="#848d97"/><circle cx="11.0" cy="11.5" r="1.6" fill="#848d97"/><circle cx="15.96" cy="11.5" r="1.6" fill="#848d97"/>
+</svg>

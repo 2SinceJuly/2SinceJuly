@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 224 23" width="224" height="23" role="img" aria-labelledby="t">
+<title id="t">Merged #47853 · Install hooks in the configuration file that Droid actually reads · +582 −221 across 7 files</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
+.link{fill:#0969da;font-weight:600}.bold{fill:#1f2328;font-weight:600}.line{stroke:#d1d9e0}.dot{fill:#fff;stroke:#969fa9;stroke-width:1.6}.now{fill:#1a7f37}
+@media(prefers-color-scheme:dark){text{fill:#a5b0bb}.link{fill:#58a6ff}.bold{fill:#f0f6fc}.line{stroke:#3d444d}.dot{fill:#0d1117;stroke:#9198a1}.now{fill:#3fb950}}
+</style>
+<style>.ref{fill:#8250df;font-variant-numeric:tabular-nums}.topic{fill:#424b56}@media(prefers-color-scheme:dark){.ref{fill:#bd9cff}.topic{fill:#c9d1d9}}</style><text x="4" y="16" font-size="12.8" font-weight="500" class="ref">#47853</text>
+<text x="61" y="16" font-size="13.1" class="topic">Fix Droid hook loading</text>
+</svg>

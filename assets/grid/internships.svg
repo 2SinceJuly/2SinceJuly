@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 830 71" width="830" height="71" role="img" aria-labelledby="t">
-<title id="t">Alibaba Cainiao / Full-Stack / 2026.08 – Now · Shanghai Shihuo / AI Agent / 2026.03 – 07 · Shanghai MuData / Frontend / 2025.10 – 12</title>
+<title id="t">Shanghai MuData / Frontend / 2025.10 – 12 · Shanghai Shihuo / AI Agent / 2026.03 – 07 · Hangzhou Alibaba / Full-Stack / 2026.08 – Now</title>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
 .link{fill:#0969da;font-weight:600}.bold{fill:#1f2328;font-weight:600}.line{stroke:#d1d9e0}.dot{fill:#fff;stroke:#969fa9;stroke-width:1.6}.now{fill:#1a7f37}
 @media(prefers-color-scheme:dark){text{fill:#a5b0bb}.link{fill:#58a6ff}.bold{fill:#f0f6fc}.line{stroke:#3d444d}.dot{fill:#0d1117;stroke:#9198a1}.now{fill:#3fb950}}
 </style>
-<path class="line" d="M10 10H816" stroke-width="1.2"/><circle cx="10" cy="10" r="8" fill="#2da44e" fill-opacity=".14"/><circle cx="10" cy="10" r="4.5" class="now"/>
-<text x="1" y="42" class="bold" font-size="16">Alibaba Cainiao</text>
-<text x="1" y="64" font-size="14">Full-Stack  ·  2026.08 – Now</text><circle cx="284" cy="10" r="4" class="dot"/>
+<path class="line" d="M10 10H558" stroke-width="1.2"/><circle cx="10" cy="10" r="4" class="dot"/>
+<text x="1" y="42" class="bold" font-size="16">Shanghai MuData</text>
+<text x="1" y="64" font-size="14">Frontend  ·  2025.10 – 12</text><circle cx="284" cy="10" r="4" class="dot"/>
 <text x="275" y="42" class="bold" font-size="16">Shanghai Shihuo</text>
-<text x="275" y="64" font-size="14">AI Agent  ·  2026.03 – 07</text><circle cx="558" cy="10" r="4" class="dot"/>
-<text x="549" y="42" class="bold" font-size="16">Shanghai MuData</text>
-<text x="549" y="64" font-size="14">Frontend  ·  2025.10 – 12</text>
+<text x="275" y="64" font-size="14">AI Agent  ·  2026.03 – 07</text><circle cx="558" cy="10" r="8" fill="#2da44e" fill-opacity=".14"/><circle cx="558" cy="10" r="4.5" class="now"/>
+<text x="549" y="42" class="bold" font-size="16">Hangzhou Alibaba</text>
+<text x="549" y="64" font-size="14">Full-Stack  ·  2026.08 – Now</text>
 </svg>
