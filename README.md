@@ -13,7 +13,7 @@
 </p>
 
 <details open>
-<summary><strong>Highlight fixes</strong></summary>
+<summary><strong>Selected Contributions</strong></summary>
 
 | Project | What changed |
 | :--- | :--- |
