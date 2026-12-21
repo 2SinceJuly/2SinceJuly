@@ -1,4 +1,4 @@
-"""Refresh profile stats and keep the two contribution lists in the same order."""
+"""Refresh profile stats while preserving inline PR links and project order."""
 import json
 import re
 import subprocess
@@ -6,11 +6,12 @@ from pathlib import Path
 
 README = Path(__file__).resolve().parents[1] / "README.md"
 PINNED = ("REA", "Orca", "Qwen Code", "AgentScope", "DeerFlow", "Flink Agents", "OpenJudge")
-SELECTED = re.compile(r"(?m)^- \*\*(?P<name>[^*]+)\*\* · .*?/pull/.*$")
 ROW = re.compile(
-    r"(?m)^(?P<prefix>- <img [^>]+> \[(?P<name>[^\]]+)\]\(https://github.com/"
-    r"(?P<owner>[\w.-]+)/(?P<repo>[\w.-]+)\) · ★ )"
-    r"[\d.]+K?(?P<topic> — .+?)(?: \(merged [\d,]+\+ PRs\))?$"
+    r"(?m)^(?P<prefix>- <img [^>]+> <samp>\[(?P<name>[^\]]+)\]\(https://github.com/"
+    r"(?P<owner>[\w.-]+)/(?P<repo>[\w.-]+)\))(?:&nbsp;)*★&nbsp;"
+    r"[\d.]+K?(?:&nbsp;)*</samp>(?P<topic> — .+?)"
+    r"(?:&nbsp;…)?"
+    r"(?: \(merged [\d,]+\+ PRs\))?$"
 )
 
 
@@ -19,7 +20,12 @@ def format_stats(row, stars, merged):
     step = 10 ** (len(str(merged)) - 1)
     milestone = merged // step * step
     suffix = f" (merged {milestone:,}+ PRs)" if milestone >= 10 else ""
-    return row["prefix"] + label + row["topic"] + suffix
+    if merged > row["topic"].count("/pull/"):
+        suffix = "&nbsp;…" + suffix
+    # The project and star columns are monospace. Pad outside the link.
+    gap = "&nbsp;" * (15 - len(row["name"]))
+    padding = "&nbsp;" * (7 - len(label))
+    return f'{row["prefix"]}{gap}★&nbsp;{label}{padding}</samp>{row["topic"]}{suffix}'
 
 
 def refresh():
@@ -47,9 +53,6 @@ def refresh():
     order = [name for name in PINNED if name in lines] + sorted(rest, key=stars.get, reverse=True)
     projects = iter(lines[name] for name in order)
     updated = ROW.sub(lambda _: next(projects), source)
-    selected = {row["name"]: row[0] for row in SELECTED.finditer(source)}
-    details = iter(selected[name] for name in dict.fromkeys(order + list(selected)) if name in selected)
-    updated = SELECTED.sub(lambda _: next(details), updated)
     if updated != source:
         README.write_text(updated, encoding="utf-8")
 

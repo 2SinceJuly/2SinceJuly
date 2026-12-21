@@ -20,32 +20,15 @@
 
 ## Open Source Contributions
 
-- <img src="./assets/projects/rea.svg" width="18" height="18" align="absmiddle" alt=""> [REA](https://github.com/morluto/rea) · ★ 505.8K — Reverse engineering (merged 1,000+ PRs)
-- <img src="./assets/projects/orca.png" width="18" height="18" align="absmiddle" alt=""> [Orca](https://github.com/stablyai/orca) · ★ 199.6K — Terminal, Git & chat (merged 50+ PRs)
-- <img src="./assets/projects/qwen.png" width="18" height="18" align="absmiddle" alt=""> [Qwen Code](https://github.com/QwenLM/qwen-code) · ★ 31.5K — CLI, MCP & telemetry (merged 10+ PRs)
-- <img src="./assets/projects/agentscope.svg" width="18" height="18" align="absmiddle" alt=""> [AgentScope](https://github.com/agentscope-ai/agentscope) · ★ 37.8K — RAG & tool safety (merged 10+ PRs)
-- <img src="./assets/orgs/bytedance.png" width="18" height="18" align="absmiddle" alt=""> [DeerFlow](https://github.com/bytedance/deer-flow) · ★ 86.7K — Memory & threads
-- <img src="./assets/orgs/apache.png" width="18" height="18" align="absmiddle" alt=""> [Flink Agents](https://github.com/apache/flink-agents) · ★ 507 — Model APIs & SDKs
-- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> [OpenJudge](https://github.com/agentscope-ai/OpenJudge) · ★ 1.2K — LLM & JSON graders
-- <img src="./assets/orgs/Tencent.png" width="18" height="18" align="absmiddle" alt=""> [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) · ★ 8.0K — AI CVE tracking
-- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> [Open Guardrail](https://github.com/alibaba/open-guardrail) · ★ 280 — K8s & CLI checks
-
-<details>
-<summary>Selected pull requests</summary>
-
-- **REA** · [Explain the choice of analysis tool](https://github.com/morluto/rea/pull/9668) · [Parse Kubernetes audit logs offline](https://github.com/morluto/rea/pull/14952)
-- **Orca** · [Restore terminal colors](https://github.com/stablyai/orca/pull/58748) · [Align the Git graph header while scrolling](https://github.com/stablyai/orca/pull/59200)
-- **Qwen Code** · [Handle MCP tool name collisions](https://github.com/QwenLM/qwen-code/pull/15757) · [Protect OAuth refresh locks](https://github.com/QwenLM/qwen-code/pull/15661)
-- **AgentScope** · [Download media asynchronously](https://github.com/agentscope-ai/agentscope/pull/3929) · [Check quoted shell arguments](https://github.com/agentscope-ai/agentscope/pull/3859)
-- **DeerFlow** · [Clear cached runs on deletion](https://github.com/bytedance/deer-flow/pull/8036) · [Report the active gateway configuration](https://github.com/bytedance/deer-flow/pull/8295)
-- **Flink Agents** · [Avoid redundant Bedrock retries](https://github.com/apache/flink-agents/pull/1605) · [Prevent Gemini token limit overflow](https://github.com/apache/flink-agents/pull/1609)
-- **OpenJudge** · [Pass the right evaluation prompt](https://github.com/agentscope-ai/OpenJudge/pull/224) · [Reject non-finite JSON numbers](https://github.com/agentscope-ai/OpenJudge/pull/226)
-- **AI-Infra-Guard** · [Add 24 CVE advisories](https://github.com/Tencent/AI-Infra-Guard/pull/758)
-- **Open Guardrail** · [Verify Kubernetes scale-downs](https://github.com/alibaba/open-guardrail/pull/70)
-
-[All merged pull requests →](https://github.com/search?q=author%3A2SinceJuly+is%3Apr+is%3Amerged&type=pullrequests)
-
-</details>
+- <img src="./assets/projects/rea.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[REA](https://github.com/morluto/rea)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;505.9K&nbsp;</samp> — [RE provenance](https://github.com/morluto/rea/pull/9668 "#9668 · Trace why Hopper, Ghidra, IDA or Kuna was selected for reverse engineering · +2,370 / −351")、[K8s audit parser](https://github.com/morluto/rea/pull/14952 "#14952 · Parse Kubernetes audit logs offline and correlate request stages by audit ID · +3,347 / −6")&nbsp;… (merged 1,000+ PRs)
+- <img src="./assets/projects/orca.png" width="18" height="18" align="absmiddle" alt=""> <samp>[Orca](https://github.com/stablyai/orca)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;199.8K&nbsp;</samp> — [Agent hooks](https://github.com/stablyai/orca/pull/47853 "#47853 · Install agent hooks in the configuration files Droid actually loads · +582 / −221")、[Memory upkeep](https://github.com/stablyai/orca/pull/51990 "#51990 · Keep background memory maintenance running across bot turns · +40 / −12")&nbsp;… (merged 50+ PRs)
+- <img src="./assets/projects/qwen.png" width="18" height="18" align="absmiddle" alt=""> <samp>[Qwen Code](https://github.com/QwenLM/qwen-code)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;31.5K&nbsp;&nbsp;</samp> — [MCP tools](https://github.com/QwenLM/qwen-code/pull/15757 "#15757 · Keep uniquely named MCP tools discoverable when other names collide · +360 / −15")、[LLM&nbsp;tracing](https://github.com/QwenLM/qwen-code/pull/16495 "#16495 · Record the OpenRouter provider and generation ID in LLM request traces · +472 / −7")&nbsp;… (merged 10+ PRs)
+- <img src="./assets/projects/agentscope.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[AgentScope](https://github.com/agentscope-ai/agentscope)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;37.8K&nbsp;&nbsp;</samp> — [Multi-KB RAG](https://github.com/agentscope-ai/agentscope/pull/3976 "#3976 · Preserve retrieval results from other knowledge bases when one fails · +210 / −12")、[Tool safety](https://github.com/agentscope-ai/agentscope/pull/3859 "#3859 · Check quoted shell arguments before executing tool commands · +458 / −29")&nbsp;… (merged 10+ PRs)
+- <img src="./assets/orgs/bytedance.png" width="18" height="18" align="absmiddle" alt=""> <samp>[DeerFlow](https://github.com/bytedance/deer-flow)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;86.7K&nbsp;&nbsp;</samp> — [Agent memory](https://github.com/bytedance/deer-flow/pull/8146 "#8146 · Scope memory operations to the selected agent · +187 / −8")、[Subagent context](https://github.com/bytedance/deer-flow/pull/8167 "#8167 · Preserve subagent reports in the parent context snapshot · +57 / −7")&nbsp;…
+- <img src="./assets/orgs/apache.png" width="18" height="18" align="absmiddle" alt=""> <samp>[Flink Agents](https://github.com/apache/flink-agents)&nbsp;&nbsp;&nbsp;★&nbsp;507&nbsp;&nbsp;&nbsp;&nbsp;</samp> — [Anthropic API](https://github.com/apache/flink-agents/pull/1615 "#1615 · Validate Anthropic chat model options in Java and Python · +1,966 / −2,015")、[watsonx API](https://github.com/apache/flink-agents/pull/1630 "#1630 · Validate watsonx chat model options in Java and Python · +1,443 / −516")&nbsp;…
+- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[OpenJudge](https://github.com/agentscope-ai/OpenJudge)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;1.2K&nbsp;&nbsp;&nbsp;</samp> — [LLM grading](https://github.com/agentscope-ai/OpenJudge/pull/222 "#222 · Align LLM grader configuration with the base grader · +57 / −6")、[Multimodal evaluation](https://github.com/agentscope-ai/OpenJudge/pull/224 "#224 · Pass the evaluation prompt to multimodal graders · +217 / −34")&nbsp;…
+- <img src="./assets/orgs/Tencent.png" width="18" height="18" align="absmiddle" alt=""> <samp>[AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)&nbsp;★&nbsp;8.0K&nbsp;&nbsp;&nbsp;</samp> — [vLLM CVEs](https://github.com/Tencent/AI-Infra-Guard/pull/742 "#742 · Add 35 AI product advisories from NVD, including vLLM vulnerabilities · +1,042 / −0")、[Kubeflow CVEs](https://github.com/Tencent/AI-Infra-Guard/pull/743 "#743 · Add 33 AI product advisories from NVD, including Kubeflow vulnerabilities · +1,767 / −0")&nbsp;…
+- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[Open Guardrail](https://github.com/alibaba/open-guardrail)&nbsp;★&nbsp;280&nbsp;&nbsp;&nbsp;&nbsp;</samp> — [K8s guards](https://github.com/alibaba/open-guardrail/pull/70 "#70 · Verify Kubernetes scale-down requests against live deployment state · +491 / −0")、[CLI&nbsp;workflows](https://github.com/alibaba/open-guardrail/pull/69 "#69 · Test both business action workflows and update CLI examples · +119 / −17")
 
 <details>
 <summary>GitHub activity</summary>
