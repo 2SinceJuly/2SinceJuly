@@ -9,23 +9,16 @@ PINNED = ("REA", "Orca", "Qwen Code", "AgentScope", "DeerFlow", "Flink Agents", 
 ROW = re.compile(
     r"(?m)^(?P<prefix>- <img [^>]+> <samp>\[(?P<name>[^\]]+)\]\(https://github.com/"
     r"(?P<owner>[\w.-]+)/(?P<repo>[\w.-]+)\))(?:&nbsp;)*★&nbsp;"
-    r"[\d.]+K?(?:&nbsp;)*</samp>(?P<topic> — .+?)"
-    r"(?:&nbsp;…)?"
-    r"(?: \(merged [\d,]+\+ PRs\))?$"
+    r"[\d.]+K?(?:&nbsp;)*</samp>(?P<topic> — .+)$"
 )
 
 
-def format_stats(row, stars, merged):
+def format_stats(row, stars):
     label = f"{stars / 1000:.1f}K" if stars >= 1000 else str(stars)
-    step = 10 ** (len(str(merged)) - 1)
-    milestone = merged // step * step
-    suffix = f" (merged {milestone:,}+ PRs)" if milestone >= 10 else ""
-    if merged > row["topic"].count("/pull/"):
-        suffix = "&nbsp;…" + suffix
     # The project and star columns are monospace. Pad outside the link.
     gap = "&nbsp;" * (15 - len(row["name"]))
     padding = "&nbsp;" * (7 - len(label))
-    return f'{row["prefix"]}{gap}★&nbsp;{label}{padding}</samp>{row["topic"]}{suffix}'
+    return f'{row["prefix"]}{gap}★&nbsp;{label}{padding}</samp>{row["topic"]}'
 
 
 def refresh():
@@ -34,10 +27,6 @@ def refresh():
     for i, row in enumerate(ROW.finditer(source)):
         owner, repo = row["owner"], row["repo"]
         fields.append(f'r{i}:repository(owner:"{owner}",name:"{repo}"){{stargazerCount}}')
-        fields.append(
-            f'p{i}:search(query:"repo:{owner}/{repo} author:2SinceJuly is:pr is:merged",'
-            'type:ISSUE,first:1){issueCount}'
-        )
     if not fields:
         raise ValueError("No contribution rows found")
     query = "query { " + " ".join(fields) + " }"
@@ -47,7 +36,7 @@ def refresh():
     for i, row in enumerate(ROW.finditer(source)):
         name = row["name"]
         stars[name] = data[f"r{i}"]["stargazerCount"]
-        lines[name] = format_stats(row, stars[name], data[f"p{i}"]["issueCount"])
+        lines[name] = format_stats(row, stars[name])
 
     rest = (name for name in lines if name not in PINNED)
     order = [name for name in PINNED if name in lines] + sorted(rest, key=stars.get, reverse=True)

@@ -21,7 +21,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 tools/activity.py "$GITHUB_REPOSITORY_OWNER"
-      - name: Refresh project stars and merged PR milestones
+      - name: Refresh project stars
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/project_stats.py
