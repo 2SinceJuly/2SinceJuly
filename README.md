@@ -15,7 +15,7 @@
 
 ✉️ Email · [`2929362966@qq.com`](mailto:2929362966@qq.com)
 
-👨‍💻 I’m putting my all into developing [`REA`](https://github.com/morluto/rea).
+👨‍💻 I’m working on [`REA`](https://github.com/morluto/rea).
 
 🌱 **Always learning, always evolving.**
 
@@ -29,7 +29,7 @@
 - <img src="./assets/orgs/apache.png" width="18" height="18" align="absmiddle" alt=""> <samp>[Flink Agents](https://github.com/apache/flink-agents)&nbsp;&nbsp;&nbsp;★&nbsp;507&nbsp;&nbsp;&nbsp;&nbsp;</samp> — [Anthropic API](https://github.com/apache/flink-agents/pull/1615 "#1615 · Validate Anthropic chat model options in Java and Python · +1,966 / −2,015")、[watsonx API](https://github.com/apache/flink-agents/pull/1630 "#1630 · Validate watsonx chat model options in Java and Python · +1,443 / −516")&nbsp;…
 - <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[OpenJudge](https://github.com/agentscope-ai/OpenJudge)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;★&nbsp;1.2K&nbsp;&nbsp;&nbsp;</samp> — [LLM grading](https://github.com/agentscope-ai/OpenJudge/pull/222 "#222 · Align LLM grader configuration with the base grader · +57 / −6")、[Multimodal evaluation](https://github.com/agentscope-ai/OpenJudge/pull/224 "#224 · Pass the evaluation prompt to multimodal graders · +217 / −34")&nbsp;…
 - <img src="./assets/orgs/Tencent.png" width="18" height="18" align="absmiddle" alt=""> <samp>[AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)&nbsp;★&nbsp;8.0K&nbsp;&nbsp;&nbsp;</samp> — [vLLM CVEs](https://github.com/Tencent/AI-Infra-Guard/pull/742 "#742 · Add 35 AI product advisories from NVD, including vLLM vulnerabilities · +1,042 / −0")、[Kubeflow CVEs](https://github.com/Tencent/AI-Infra-Guard/pull/743 "#743 · Add 33 AI product advisories from NVD, including Kubeflow vulnerabilities · +1,767 / −0")&nbsp;…
-- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[Open Guardrail](https://github.com/alibaba/open-guardrail)&nbsp;★&nbsp;280&nbsp;&nbsp;&nbsp;&nbsp;</samp> — [K8s guards](https://github.com/alibaba/open-guardrail/pull/70 "#70 · Verify Kubernetes scale-down requests against live deployment state · +491 / −0")、[CLI&nbsp;workflows](https://github.com/alibaba/open-guardrail/pull/69 "#69 · Test both business action workflows and update CLI examples · +119 / −17")
+- <img src="./assets/orgs/alibaba.svg" width="18" height="18" align="absmiddle" alt=""> <samp>[Open Guardrail](https://github.com/alibaba/open-guardrail)&nbsp;★&nbsp;280&nbsp;&nbsp;&nbsp;&nbsp;</samp> — [K8s guards](https://github.com/alibaba/open-guardrail/pull/70 "#70 · Verify Kubernetes scale-down requests against live deployment state · +491 / −0")、[CLI&nbsp;workflows](https://github.com/alibaba/open-guardrail/pull/69 "#69 · Test both business action workflows and update CLI examples · +119 / −17")&nbsp;…
 
 <details>
 <summary>GitHub activity</summary>
