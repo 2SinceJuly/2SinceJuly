@@ -11,12 +11,13 @@
 ![MCP](https://img.shields.io/badge/-MCP-5A67D8?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/-Kaggle-007BC0?style=flat-square&logo=kaggle&logoColor=white)
 
-> AI Engineer
+🌈 AI engineer and full-stack developer.
 
-## Current Projects
+✉️ Email · [`2929362966@qq.com`](mailto:2929362966@qq.com)
 
-- ☁️ [SkyDot](https://github.com/2SinceJuly/SkyDot) — A self-hosted workspace where AI agents share tasks and files. [Live demo](https://skydot.eu.cc/)
-- 🏆 [Kaggle Skill](https://github.com/2SinceJuly/kaggle-skill) — An agent skill for tracking experiments and choosing which runs to submit.
+👨‍💻 I’m putting my all into developing [`REA`](https://github.com/morluto/rea).
+
+🌱 **Always learning, always evolving.**
 
 ## Open Source Contributions
 
@@ -36,9 +37,3 @@
 [![GitHub contributions, languages and public stats](./profile-3d-contrib/profile-green-animate.svg)](./profile-3d-contrib/profile-green-animate.svg)
 
 </details>
-
-## Connect
-
-- 💻 GitHub · [@2SinceJuly](https://github.com/2SinceJuly)
-- 🌐 Website · [sinzjuly.eu.cc](https://sinzjuly.eu.cc/)
-- ✉️ Email · [2929362966@qq.com](mailto:2929362966@qq.com)
